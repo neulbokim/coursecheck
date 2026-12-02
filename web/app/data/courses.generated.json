@@ -135,21 +135,6 @@
     "note": ""
   },
   {
-    "id": "CHS2003-01",
-    "year": 2026,
-    "term": "동계학기",
-    "department": "전인교육원",
-    "code": "CHS2003",
-    "section": "01",
-    "name": "현대동아시아의형성",
-    "credits": 3,
-    "schedule": "월,화,수,목,금 13:00~15:45",
-    "professor": "Gao, Ming",
-    "english": true,
-    "target": "전학년",
-    "note": ""
-  },
-  {
     "id": "COR1003-01",
     "year": 2026,
     "term": "동계학기",
@@ -278,7 +263,7 @@
     "section": "01",
     "name": "이산구조",
     "credits": 3,
-    "schedule": "",
+    "schedule": "월,화,수,목,금 13:00~15:45",
     "professor": "장나은",
     "english": false,
     "target": "전학년",
@@ -958,21 +943,6 @@
     "english": false,
     "target": "전학년",
     "note": "학군사관 후보생 대상, 자유선택, 현장실습과목"
-  },
-  {
-    "id": "SHS2001-01",
-    "year": 2026,
-    "term": "동계학기",
-    "department": "전인교육원",
-    "code": "SHS2001",
-    "section": "01",
-    "name": "현대사회의이해",
-    "credits": 3,
-    "schedule": "월,화,수,목,금 13:00~16:00",
-    "professor": "민병교",
-    "english": false,
-    "target": "",
-    "note": "CU12 공유대학, 2~4학년 수강가능, 성적평가방식(절대평가/상대평가)은 CU공유대학의 운영방침에 따라 운영됨."
   },
   {
     "id": "SHS2005-01",
