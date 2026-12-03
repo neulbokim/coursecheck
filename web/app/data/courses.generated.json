@@ -570,21 +570,6 @@
     "note": ""
   },
   {
-    "id": "JPN2010-01",
-    "year": 2026,
-    "term": "동계학기",
-    "department": "일본문화전공",
-    "code": "JPN2010",
-    "section": "01",
-    "name": "일본학개론",
-    "credits": 3,
-    "schedule": "월,화,수,목,금 09:00~11:45",
-    "professor": "허지은",
-    "english": false,
-    "target": "전학년",
-    "note": ""
-  },
-  {
     "id": "KOR4505-01",
     "year": 2026,
     "term": "동계학기",
@@ -850,21 +835,6 @@
     "credits": 3,
     "schedule": "",
     "professor": "이영주",
-    "english": false,
-    "target": "전학년",
-    "note": ""
-  },
-  {
-    "id": "PHI2001-01",
-    "year": 2026,
-    "term": "동계학기",
-    "department": "철학과",
-    "code": "PHI2001",
-    "section": "01",
-    "name": "철학개론",
-    "credits": 3,
-    "schedule": "월,화,수,목,금 13:00~15:45",
-    "professor": "서상복",
     "english": false,
     "target": "전학년",
     "note": ""
