@@ -53,7 +53,7 @@
     "section": "01",
     "name": "이산구조",
     "credits": 3,
-    "schedule": "월,화,수,목,금 13:00~15:45 [K309]",
+    "schedule": "월,화,수,목,금 13:00~15:45 [K504]",
     "professor": "장나은",
     "english": false,
     "target": "전학년",
@@ -263,7 +263,7 @@
     "section": "01",
     "name": "이산구조",
     "credits": 3,
-    "schedule": "월,화,수,목,금 13:00~15:45 [K309]",
+    "schedule": "월,화,수,목,금 13:00~15:45 [K504]",
     "professor": "장나은",
     "english": false,
     "target": "전학년",
@@ -402,7 +402,7 @@
     "professor": "양미경",
     "english": false,
     "target": "전학년",
-    "note": "교직과정 이수자만 신청가능, 강의 및 수강제한 인원 없음. 해당기관에서 60시간 교육봉사활동 시행"
+    "note": "별도강의 없음/ 교직이수 학생만 신청 및 학점인정 가능"
   },
   {
     "id": "EEE2187-01",
